@@ -1,0 +1,9 @@
+{
+  "name": "xyb-firefly-posters",
+  "version": "1.0.0",
+  "private": true,
+  "description": "小X宝社区 × GCC 开源萤火虫计划招募图集生成器",
+  "engines": { "node": ">=20.6" },
+  "scripts": { "render": "node render.cjs" },
+  "dependencies": { "playwright": "^1.55.1", "qrcode": "^1.5.4" }
+}
